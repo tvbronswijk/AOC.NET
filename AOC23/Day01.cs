@@ -1,7 +1,6 @@
-﻿using AOC22.Shared;
-using System.Collections.Frozen;
+﻿using System.Collections.Frozen;
 
-namespace AOC22
+namespace AOC23
 {
     internal class Day01 : BaseDay
     {

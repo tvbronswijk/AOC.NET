@@ -1,4 +1,4 @@
-﻿namespace AOC22.Shared
+﻿namespace AOC23.Shared
 {
     public static class FileReader
     {

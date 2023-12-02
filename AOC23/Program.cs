@@ -1,4 +1,5 @@
-﻿global using AoCHelper;
+﻿global using AOC23.Shared;
+global using AoCHelper;
 
 if (args.Length == 0)
 {
