@@ -1,0 +1,12 @@
+<Solution>
+  <Configurations>
+    <Platform Name="Any CPU" />
+    <Platform Name="x64" />
+  </Configurations>
+  <Project Path="AOC21/AOC21.csproj">
+    <Platform Solution="*|x64" Project="x64" />
+  </Project>
+  <Project Path="AOC22/AOC22.csproj" />
+  <Project Path="AOC23/AOC23.csproj" />
+  <Project Path="AOC26/AOC26.csproj" />
+</Solution>
