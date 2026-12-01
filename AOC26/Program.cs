@@ -1,4 +1,4 @@
-﻿// global using AOC26.Shared;
+﻿global using AOC26.Shared;
 global using AoCHelper;
 
 if (args.Length == 0)
